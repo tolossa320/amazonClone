@@ -1,0 +1,329 @@
+/* =====================================
+   MAIN CART CONTAINER
+===================================== */
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+
+  max-width: 1250px;
+  margin: 40px auto;
+  padding: 20px;
+
+  min-height: 60vh;
+}
+
+/* =====================================
+   CART PRODUCTS SECTION
+===================================== */
+
+.cart_container {
+  flex: 3;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.cart_container h2 {
+  color: #1e293b;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.cart_container h3 {
+  color: #475569;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.cart_container hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.cart_container > p {
+  padding: 30px 10px;
+  color: #64748b;
+  font-size: 17px;
+  text-align: center;
+}
+
+/* =====================================
+   INDIVIDUAL CART PRODUCT
+===================================== */
+
+.cart_product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.cart_product:last-child {
+  border-bottom: none;
+}
+
+/* =====================================
+   QUANTITY BUTTON CONTAINER
+===================================== */
+
+.btn_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 55px;
+  padding: 8px;
+
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 25px;
+  gap: 5px;
+}
+
+.btn_container span {
+  color: #1e293b;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* =====================================
+   INCREMENT / DECREMENT BUTTONS
+===================================== */
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 38px;
+  height: 38px;
+
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+
+  color: #f97316;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #ffedd5;
+  color: #ea580c;
+  transform: scale(1.1);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* =====================================
+   SUBTOTAL SECTION
+===================================== */
+
+.subtotal {
+  flex: 1;
+  min-width: 260px;
+  height: fit-content;
+
+  background: #ffffff;
+  padding: 25px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.subtotal > div {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* =====================================
+   SUBTOTAL TEXT
+===================================== */
+
+.subtotal p {
+  color: #1e293b;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* =====================================
+   GIFT CHECKBOX
+===================================== */
+
+.subtotal > div > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #475569;
+  font-size: 14px;
+}
+
+.subtotal input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #f97316;
+  cursor: pointer;
+}
+
+/* =====================================
+   CHECKOUT LINK
+===================================== */
+
+.subtotal a {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  background: #f97316;
+  color: #ffffff;
+
+  text-align: center;
+  text-decoration: none;
+  text-transform: capitalize;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+.subtotal a:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 12px rgba(249, 115, 22, 0.25);
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 900px) {
+  .container {
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .cart_container {
+    padding: 18px;
+  }
+
+  .subtotal {
+    min-width: 220px;
+    padding: 20px;
+  }
+
+  .cart_product {
+    gap: 12px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 650px) {
+  .container {
+    flex-direction: column;
+    margin: 15px auto;
+    padding: 12px;
+  }
+
+  .cart_container {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+  }
+
+  .cart_container h2 {
+    font-size: 22px;
+  }
+
+  .cart_container h3 {
+    font-size: 18px;
+  }
+
+  .cart_product {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+  }
+
+  .btn_container {
+    flex-direction: row;
+    min-width: auto;
+    padding: 4px 8px;
+    gap: 8px;
+  }
+
+  .btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .btn svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .subtotal {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 20px;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE DEVICES
+===================================== */
+
+@media screen and (max-width: 380px) {
+  .container {
+    padding: 8px;
+  }
+
+  .cart_container {
+    padding: 12px;
+  }
+
+  .cart_container h2 {
+    font-size: 20px;
+  }
+
+  .cart_container h3 {
+    font-size: 16px;
+  }
+
+  .subtotal {
+    padding: 15px;
+  }
+
+  .subtotal p {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,263 @@
+/* =====================================
+   PAYMENT / CHECKOUT PAGE
+===================================== */
+
+.Payment_header {
+  width: 100%;
+  padding: 22px 5%;
+  background: #fff;
+  color: #232f3e;
+  font-size: 25px;
+  font-weight: 700;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Main checkout container */
+.Payment {
+  max-width: 1200px;
+  width: 94%;
+  margin: 30px auto;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Section headings */
+.Payment h3 {
+  color: #232f3e;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* Flexible section layout */
+.flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 35px;
+  padding: 20px 0;
+}
+
+.flex h3 {
+  flex: 0 0 220px;
+}
+
+.flex > div {
+  flex: 1;
+}
+
+/* Delivery address */
+.flex > div > div {
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Horizontal separator */
+.Payment hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 20px 0;
+}
+
+/* =====================================
+   REVIEW PRODUCTS
+===================================== */
+
+.Payment > div:nth-of-type(2) {
+  padding: 15px 0;
+}
+
+.Payment > div:nth-of-type(2) > div {
+  width: 100%;
+}
+
+.Payment > div:nth-of-type(2) > div > div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* =====================================
+   PAYMENT FORM
+===================================== */
+
+.card_form {
+  width: 100%;
+  max-width: 550px;
+  padding: 25px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.card_label {
+  display: block;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Stripe CardElement styling */
+.card_form :global(.StripeElement) {
+  display: block;
+  width: 100%;
+  padding: 14px 12px;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card_form :global(.StripeElement--focus) {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
+}
+
+.card_form :global(.StripeElement--invalid) {
+  border-color: #dc2626;
+}
+
+/* Error message */
+.card_error {
+  display: block;
+  color: #dc2626;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Order total */
+.total {
+  display: block;
+  color: #232f3e;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 25px 0 20px;
+}
+
+/* Pay button */
+.payment_btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 20px;
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment_btn:hover:not(:disabled) {
+  background: #d97706;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(217, 119, 6, 0.2);
+}
+
+.payment_btn:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Processing animation container */
+.processing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.processing p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Security message */
+.secure_message {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+  margin-top: 18px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .Payment_header {
+    font-size: 21px;
+    padding: 18px 4%;
+  }
+
+  .Payment {
+    width: 96%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  .flex {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .flex h3 {
+    flex: auto;
+    margin-bottom: 5px;
+  }
+
+  .card_form {
+    max-width: 100%;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .Payment_header {
+    font-size: 18px;
+    padding: 16px;
+  }
+
+  .Payment {
+    width: 94%;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 7px;
+  }
+
+  .Payment h3 {
+    font-size: 17px;
+  }
+
+  .flex > div > div {
+    font-size: 14px;
+  }
+
+  .card_form {
+    padding: 16px;
+  }
+
+  .total {
+    font-size: 19px;
+  }
+
+  .payment_btn {
+    font-size: 15px;
+  }
+}

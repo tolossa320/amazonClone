@@ -1,0 +1,115 @@
+/* Main container */
+.container {
+  background-color: #e9dddd;
+  min-height: 80vh;
+  padding: 30px 20px;
+}
+
+/* Order content container */
+.order_container {
+  background-color: #ffffff;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Main heading */
+.container h2 {
+  color: #333333;
+  font-size: 26px;
+  font-weight: 700;
+  border-bottom: 2px solid #f3a847;
+  padding: 15px 10px 20px;
+  margin-bottom: 25px;
+}
+
+/* Order ID heading */
+.order_container h3 {
+  color: #222222;
+  font-size: 19px;
+  margin: 20px 0 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Payment status */
+.order_container > div > p {
+  color: #555555;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* Ordered products heading */
+.order_container h4 {
+  color: #333333;
+  font-size: 17px;
+  margin: 20px 0 15px;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 10px;
+}
+
+/* Individual order card */
+.order_container > div:not(:first-child) {
+  border-top: 3px solid #f3a847;
+}
+
+/* Order information */
+.order_container > div {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+}
+
+/* Empty, loading and authentication messages */
+.order_container > p {
+  color: #555555;
+  font-size: 16px;
+  padding: 15px 10px;
+  text-align: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 12px;
+  }
+
+  .order_container {
+    padding: 15px;
+  }
+
+  .container h2 {
+    font-size: 22px;
+    padding: 12px 5px 15px;
+  }
+
+  .order_container h3 {
+    font-size: 16px;
+  }
+
+  .order_container h4 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 12px 8px;
+  }
+
+  .order_container {
+    padding: 12px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+
+  .order_container > div {
+    padding: 12px;
+  }
+}
